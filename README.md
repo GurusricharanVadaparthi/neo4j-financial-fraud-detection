@@ -1,8 +1,11 @@
 # Graph Database for Financial Fraud Detection (Neo4j)
 
-**BTech Project:** Graph Database and Its Application in Financial Fraud Detection: Exploring Neo4j for Financial Transaction Analysis
+**BTech Project:** Graph Database and Its Application in Financial Fraud Detection: Exploring Neo4j for Financial Transaction Analysis|
+
 **Student:** V. Guru Sri Charan (23CS02012)
+
 **Department:** Computer Science and Engineering, SECS, IIT Bhubaneswar
+
 **Supervisor:** Dr. Padmalochan Bera
 
 [![Poster preview](poster/poster_preview.png)](poster/Guru_Sri_Charan_BTP_Poster.pdf)

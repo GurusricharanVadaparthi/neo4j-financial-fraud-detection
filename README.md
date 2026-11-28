@@ -8,9 +8,9 @@
 
 **Supervisor:** Dr. Padmalochan Bera
 
-[![Poster preview](poster/poster_preview.png)](poster/Guru_Sri_Charan_BTP_Poster.pdf)
+[![Poster preview](poster/poster_preview.png)](poster/Guru%20Sri%20Charan%20BTP%20Poster.pdf)
 
-**Full poster (PDF):** [poster/Guru_Sri_Charan_BTP_Poster.pdf](poster/Guru_Sri_Charan_BTP_Poster.pdf)
+**Full poster (PDF):** [Guru Sri Charan BTP Poster.pdf](poster/Guru%20Sri%20Charan%20BTP%20Poster.pdf)
 
 ---
 

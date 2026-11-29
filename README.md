@@ -66,7 +66,7 @@ Bands: **0–1 Low · 2–3 Medium · 4–6 High**
 
 - **17 money loops** found and stored (5 three-account, 12 four-account).
 - Three new transfers (T021–T023) closed a loop **A101 → A104 → A107 → A101** in **10 minutes**, moving 3,500 around the loop.
-- Besides this loop, a full re-scan found **9 more new loops**, each mixing old and new transfers (7 loops before the new batch, 17 after).
+- Besides this loop, a full re-scan found **9 more loops**, each mixing old and new transfers (7 loops before the new batch, 17 after).
 - Only **3 of 17 loops** finish within 30 minutes: T001–T003, T021–T023 and T007–T010.
 - **A101** is ranked first (score 6). It shows all four warning signs.
 - **Louvain** community detection independently grouped **A101, A104 and A107** as the highest-scoring community.

@@ -1,6 +1,6 @@
-# Graph Database for Financial Fraud Detection (Neo4j)
+# Graph Database for Financial Fraud Detection Using Neo4j
 
-**Bachelor's Thesis Project:** Graph Database and Its Application in Financial Fraud Detection: Exploring Neo4j for Financial Transaction Analysis
+**Bachelor's Thesis Project:** Graph Database for Financial Fraud Detection Using Neo4j
 
 **Student:** V. Guru Sri Charan (23CS02012)
 

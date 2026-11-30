@@ -19,7 +19,7 @@
 Fraudsters often hide money by passing it through several accounts in a **loop** (A → B → C → A).
 Each transfer looks normal on its own, so checking transactions one by one misses the pattern.
 
-In this project I store accounts and transfers as a **graph in Neo4j** and use **Cypher queries** to:
+In this project we store accounts and transfers as a **graph in Neo4j** and use **Cypher queries** to:
 
 1. Find four warning signs: high-value transfers, repeated transfers, two-way transfers and money loops.
 2. Save every money loop as a `FraudPattern` node linked to its accounts.
@@ -55,7 +55,7 @@ S(a) = 3·C + R + B + H
 
 | Sign | Meaning |
 |---|---|
-| C | account is in a 3- or 4-account money loop (weight 3, my choice; not yet tested on labeled data) |
+| C | account is in a 3- or 4-account money loop (weight 3, our choice; not yet tested on labeled data) |
 | R | same sender pays the same receiver 2 or more times |
 | B | money goes both ways between two accounts |
 | H | account sends or receives a transfer of 5,000 or more |
@@ -69,7 +69,7 @@ Bands: **0–1 Low · 2–3 Medium · 4–6 High**
 - Besides this loop, a full re-scan found **9 more loops**, each mixing old and new transfers (7 loops before the new batch, 17 after).
 - Only **3 of 17 loops** happen in time order within 30 minutes: T001–T003, T021–T023 and T007–T010.
 - **A101** is ranked first (score 6). It shows all four warning signs and is in 12 of the 17 loops.
-- **Louvain** community detection found the group **A101, A104 and A107**, which got the highest community score (calculated with my own formula) and contains A101.
+- **Louvain** community detection found the group **A101, A104 and A107**, which got the highest community score (calculated with our own formula) and contains A101.
 - **Limitation:** all 10 accounts are in at least one loop, so the loop sign alone cannot separate them.
 
 | Account | C | R | B | H | Score | Level |

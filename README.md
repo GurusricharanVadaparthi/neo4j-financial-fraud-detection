@@ -55,7 +55,7 @@ S(a) = 3·C + R + B + H
 
 | Sign | Meaning |
 |---|---|
-| C | account is in a 3- or 4-account money loop (weight 3, strongest sign) |
+| C | account is in a 3- or 4-account money loop (weight 3, my choice; not yet tested on labeled data) |
 | R | same sender pays the same receiver 2 or more times |
 | B | money goes both ways between two accounts |
 | H | account is part of a transfer of 5,000 or more |

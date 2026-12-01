@@ -62,6 +62,18 @@ S(a) = 3·C + R + B + H
 
 Bands: **0–1 Low · 2–3 Medium · 4–6 High**
 
+**Fast loop:** a loop whose transfers happen in time order and finish within 30 minutes.
+
+```
+t1 < t2 < ... < tk   and   tk - t1 <= 30 min
+```
+
+**Community score (Louvain check):**
+
+```
+Score = (Internal% + Density + Activity + Involvement) / 4
+```
+
 ## Key results
 
 - **17 money loops** found and stored (5 three-account, 12 four-account).
@@ -69,7 +81,7 @@ Bands: **0–1 Low · 2–3 Medium · 4–6 High**
 - Besides this loop, a full re-scan found **9 more loops**, each mixing old and new transfers (7 loops before the new batch, 17 after).
 - Only **3 of 17 loops** happen in time order within 30 minutes: T001–T003, T021–T023 and T007–T010.
 - **A101** is ranked first (score 6). It shows all four warning signs and is in 12 of the 17 loops.
-- **Louvain** community detection found the group **A101, A104 and A107**, which got the highest community score (calculated with our own formula) and contains A101.
+- **Louvain** community detection found the group **A101, A104 and A107**, which got the highest community score (72.47) and contains A101.
 - **Limitation:** all 10 accounts are in at least one loop, so the loop sign alone cannot separate them.
 
 | Account | C | R | B | H | Score | Level |
@@ -83,7 +95,7 @@ Bands: **0–1 Low · 2–3 Medium · 4–6 High**
 
 ## How to run
 
-**Needs:** Neo4j Desktop (Neo4j 5.x) with the **Graph Data Science (GDS)** plugin installed (only needed for step 06).
+**Needs:** Neo4j Desktop (we used version 2.3.1) with the **Graph Data Science (GDS)** plugin installed (only needed for step 06).
 
 Open a new database and run the files in [`queries/`](queries/) in order. Run one statement at a time.
 Each file has the expected result written in a comment, so you can check your output.
